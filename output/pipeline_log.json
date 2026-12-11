@@ -1,7 +1,7 @@
 {
   "pipeline": "v3.0-final",
-  "started": "2026-12-10T07:56:24.703703+08:00",
-  "elapsed_sec": 61.0,
+  "started": "2026-12-11T10:24:26.135079+08:00",
+  "elapsed_sec": 52.0,
   "total": 4,
   "ok_count": 4,
   "fail_count": 0,
@@ -10,25 +10,25 @@
       "step": "01_registry",
       "status": "ok",
       "detail": "1535 CSV",
-      "time": "07:56:25"
+      "time": "10:24:26"
     },
     {
       "step": "02_universe",
       "status": "ok",
       "detail": "300 stocks",
-      "time": "07:57:20"
+      "time": "10:25:14"
     },
     {
       "step": "03_sync",
       "status": "ok",
       "detail": "synced for 300 codes",
-      "time": "07:57:24"
+      "time": "10:25:17"
     },
     {
       "step": "03b_data_days",
       "status": "ok",
       "detail": "303 trading days, min=4",
-      "time": "07:57:25"
+      "time": "10:25:18"
     }
   ]
 }
