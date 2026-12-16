@@ -1,10 +1,10 @@
 {
-  "csv_count": 1543,
+  "csv_count": 1544,
   "total_trading_days": 311,
   "date_range": "2025-09-03 ~ 2026-12-16",
   "first_date": "2025-09-03",
   "last_date": "2026-12-16",
-  "updated_at": "2026-12-16T12:12:03.237875+08:00",
+  "updated_at": "2026-12-17T03:21:37.337380+08:00",
   "per_stock_stats": {
     "max_days": 180,
     "min_days": 4,
