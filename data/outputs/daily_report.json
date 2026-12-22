@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "timestamp": "2026-12-22T02:43:55.103736+08:00",
+  "date": "2026-12-23",
+  "timestamp": "2026-12-23T00:32:42.308242+08:00",
   "version": "3.0-final",
   "state_machine": {
     "state": "COLLECT_ONLY",
@@ -42,7 +42,7 @@
     "date_range": "2025-09-03 ~ 2026-12-18",
     "first_date": "2025-09-03",
     "last_date": "2026-12-18",
-    "updated_at": "2026-12-22T02:43:55.092394+08:00",
+    "updated_at": "2026-12-23T00:32:42.285521+08:00",
     "per_stock_stats": {
       "max_days": 180,
       "min_days": 4,
