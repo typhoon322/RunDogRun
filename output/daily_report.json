@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "timestamp": "2026-12-25T00:13:42.432890+08:00",
+  "date": "2026-12-29",
+  "timestamp": "2026-12-29T03:53:16.068968+08:00",
   "version": "3.0-final",
   "state_machine": {
     "state": "COLLECT_ONLY",
@@ -37,12 +37,12 @@
   },
   "universe_size": 300,
   "data_days": {
-    "csv_count": 1545,
-    "total_trading_days": 313,
-    "date_range": "2025-09-03 ~ 2026-12-18",
+    "csv_count": 1554,
+    "total_trading_days": 319,
+    "date_range": "2025-09-03 ~ 2026-12-28",
     "first_date": "2025-09-03",
-    "last_date": "2026-12-18",
-    "updated_at": "2026-12-25T00:13:42.418918+08:00",
+    "last_date": "2026-12-28",
+    "updated_at": "2026-12-29T03:53:16.051908+08:00",
     "per_stock_stats": {
       "max_days": 180,
       "min_days": 4,
